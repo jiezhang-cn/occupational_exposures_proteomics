@@ -1,0 +1,16 @@
+# Individual-level data, results and downloaded resources are never committed
+data/
+results/
+external/
+*.rds
+*.npy
+*.f32
+*.csv
+*.csv.gz
+*.tsv
+*.xlsx
+*.log
+__pycache__/
+*.pyc
+.Rhistory
+.RData
